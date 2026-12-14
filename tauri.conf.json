@@ -1,0 +1,4 @@
+{"productName":"LE PROF","version":"1.0.0","identifier":"ci.leprof.app",
+"build":{"frontendDist":"../www"},
+"app":{"windows":[{"title":"LE PROF","width":1100,"height":750}],"security":{"csp":null}},
+"bundle":{"active":true,"targets":["nsis"],"icon":["icons/32x32.png","icons/128x128.png","icons/128x128@2x.png","icons/icon.ico"]}}
